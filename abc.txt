@@ -1,0 +1,24 @@
+ogrenciler=[{
+    'isim': 'ali',
+    'yas ': 20,
+    'cinsiyet': "erkek",
+    'd.yeri': "samsun"
+},
+{
+    'isim': 'vejdi',
+    'yas ': 70,
+    'cinsiyet': "erkek",
+    'd.yeri': "diyarbakır"
+},
+{
+    'isim': 'musa',
+    'yas ': 30,
+    'cinsiyet': "erkek",
+    'd.yeri': "bolu"
+},
+{
+    'isim': 'mehmet',
+    'yas ': 25,
+    'cinsiyet': "erkek",
+    'd.yeri': "izmir"
+}]

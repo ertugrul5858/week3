@@ -1,0 +1,9 @@
+from trc import*
+sayac=0
+for bilgi in bilgiler:
+    sayac=+1
+    try:
+        print(bilgi["status"])
+    except:
+        pass
+        print(sayac)

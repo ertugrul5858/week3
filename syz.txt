@@ -1,0 +1,16 @@
+from abc import *
+s=''
+for i in ogrenciler:
+    if i['yas']<20 and i['cinsiyet']=='erkek':
+       s=i
+    print(s)
+    print(type(s))
+    s=str(s)
+    print(type(s))
+    with open("turkmenistan.txt.py", "w",encoding='utf-8') as f:
+        f.write(s)
+
+
+
+
+

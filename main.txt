@@ -1,0 +1,29 @@
+f = open("türkmenistan.txt",'r',)
+print(f.read())
+
+with open("türkmenistan,txt", "w")as f:
+    f.write("nasiba")
+
+    f= open("turkmen.txt","x")
+try:
+        f=open("turkmen.txt","x")
+except:
+        print("böyle bir dosya mevcut başka bir isim deneyin")
+
+
+        isimler=['eren','nasiba','guncha','gulsen','ırmak']
+
+for isim in isimler:
+ print(isim)
+
+
+szl={
+  'isim':'ali',
+  'yas ':20,
+  'cinsiyet':"erkek",
+    'd.yeri': "samsun"
+}
+for i in szl.values():
+    print(i)
+
+    print(szl['isim'])
